@@ -1,0 +1,6 @@
+{
+  "name": "Swift Apply",
+  "description": "A calm, accessible job application helper designed for non-technical job seekers with guided steps, application tracking, snapshot history, and full data ownership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
